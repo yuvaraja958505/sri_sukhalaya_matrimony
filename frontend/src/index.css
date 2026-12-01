@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #B87333;
+  /* The primary gold/brown color from the image */
+  --color-primary-dark: #9e6027;
+  --color-accent: #fdfaf6;
+  /* The light header background */
+  --color-accent-dark: #f0e9dd;
+  --color-background: #ffffff;
+
+  --font-tamil: "Noto Serif Tamil", serif;
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+}
+
+body {
+  @apply bg-background text-gray-900 font-body;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  @apply font-heading;
+}
+
+.tamil-text {
+  @apply font-tamil;
+}
+
+@layer utilities {
+  .btn-primary {
+    @apply bg-primary hover:bg-primary-dark text-white font-semibold py-3 px-6 rounded-full shadow-md transition-all duration-300;
+  }
+
+  .btn-accent {
+    @apply bg-accent hover:bg-accent-dark text-white font-semibold py-3 px-6 rounded-full shadow-md transition-all duration-300;
+  }
+
+  .btn-outline {
+    @apply border-2 border-primary text-primary hover:bg-primary hover:text-white font-semibold py-3 px-6 rounded-full shadow-sm transition-all duration-300;
+  }
+
+  .input-field {
+    @apply w-full border border-gray-200 bg-white rounded-lg px-4 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all duration-200;
+  }
+}
